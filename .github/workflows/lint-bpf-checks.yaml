@@ -135,7 +135,7 @@ jobs:
         run: |
           make -C test run_bpf_tests COVER=1 || (echo "Run 'make -C test run_bpf_tests COVER=1' locally to investigate failures"; exit 1)
       - name: Archive code coverage results
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: bpf-code-coverage-report
           path: bpf-coverage.html
